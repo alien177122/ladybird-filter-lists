@@ -1,0 +1,20 @@
+[project]
+name = "ladybird-filter-lists"
+version = "0.1.0"
+description = "CLI for managing Ladybird content-blocking filter lists"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "BSD-2-Clause"}
+authors = [{name = "Ladybird Community"}]
+keywords = ["ladybird", "adblock", "filter-list", "content-blocking"]
+
+[project.scripts]
+ladybird-filters = "ladybird_filter_lists.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ladybird_filter_lists*"]
