@@ -33,4 +33,10 @@ KNOWN = {
     "ublock-badware": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/badware.txt",
     "ublock-privacy": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/privacy.txt",
     "peter-lowe-ads": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=0&mimetype=plaintext",
+    # Russian
+    "ruadlist": "https://easylist-downloads.adblockplus.org/ruadlist+easylist.txt",
+    "adguard-russian": "https://filters.adtidy.org/extension/ublock/filters/1.txt",
+    "adguard-base": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
+    "adguard-tracking": "https://filters.adtidy.org/extension/ublock/filters/3.txt",
+    "adguard-annoyance": "https://filters.adtidy.org/extension/ublock/filters/14.txt",
 }
